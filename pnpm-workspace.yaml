@@ -9,10 +9,12 @@ onlyBuiltDependencies:
   - sharp
   - unrs-resolver
 # Fuerza una única versión de Vite para evitar el conflicto de tipos entre
-# vitest/config y @vitejs/plugin-react (que arrastraban vite 7 y vite 6).
+# vitest/config y @vitejs/plugin-react.
 # Overrides de seguridad: parches críticos/altos de Dependabot y pnpm audit.
 overrides:
-  vite: 6.4.5
+  vite: 8.1.6
+  minimatch: 11.0.10
+  glob: 14.0.6
   'brace-expansion@<1.1.21': 1.1.21
   'brace-expansion@>=2 <2.1.7': 2.1.7
   'brace-expansion@>=3 <5.0.12': 5.0.12

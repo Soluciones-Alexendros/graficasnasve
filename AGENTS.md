@@ -60,7 +60,7 @@ Una sesión = una unidad cohesiva. PR pequeño. Mensajes al humano y commits en 
 
 ## Stack y comandos
 
-- Node 22 (`.nvmrc`), **pnpm 11.5.2**, Next.js 16 App Router, React 19, TypeScript strict, Tailwind v4, Vitest, Playwright
+- Node 24 (`.nvmrc`), **pnpm 11.5.2**, Next.js 16 App Router, React 19, TypeScript strict, Tailwind v4, Vitest, Playwright
 - Coverage documentado: mínimo de flota **≥ 70 %** (`docs/guides/calidad.md`)
 
 ```bash
