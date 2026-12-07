@@ -5,7 +5,7 @@
   "license": "UNLICENSED",
   "packageManager": "pnpm@11.5.2",
   "engines": {
-    "node": "22.x"
+    "node": "24.x"
   },
   "scripts": {
     "dev": "next dev",
@@ -26,10 +26,10 @@
     "@supabase/supabase-js": "^2.107.0",
     "driver.js": "^1.4.0",
     "lucide-react": "^1.17.0",
-    "next": "16.4.3",
+    "next": "16.4.6",
     "next-themes": "^0.4.6",
-    "react": "19.2.4",
-    "react-dom": "19.2.4",
+    "react": "19.2.7",
+    "react-dom": "19.2.7",
     "react-email": "^6.5.0",
     "react-hook-form": "^7.77.0",
     "resend": "^6.12.4",
@@ -45,16 +45,16 @@
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
-    "@vitejs/plugin-react": "^4.7.0",
+    "@vitejs/plugin-react": "^6.0.3",
     "@vitest/coverage-v8": "^4.1.12",
     "eslint": "^9",
-    "eslint-config-next": "16.4.3",
+    "eslint-config-next": "16.4.6",
     "happy-dom": "21.0.4",
     "prettier": "^3.8.4",
     "supabase": "^2.105.0",
     "tailwindcss": "^4",
     "typescript": "^5",
-    "vite": "^6.4.5",
+    "vite": "^8.1.6",
     "vite-tsconfig-paths": "^6.1.1",
     "vitest": "^4.1.12"
   }

@@ -15,7 +15,7 @@ concurrency:
   cancel-in-progress: true
 
 env:
-  NODE_VERSION: '22'
+  NODE_VERSION: '24'
   PNPM_VERSION: '11'
   SHA_DEPLOY_CACHE: ${{ github.sha }}
   FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: 'true'
@@ -126,7 +126,8 @@ jobs:
   smoke:
     name: smoke
     needs: [build]
-    runs-on: ubuntu-latest
+    # ubuntu-latest es 26.04 y Playwright 1.60 no publica Chromium para esa imagen.
+    runs-on: ubuntu-24.04
     timeout-minutes: 15
     permissions:
       contents: read
@@ -154,12 +155,17 @@ jobs:
         run: pnpm install --frozen-lockfile
 
       - name: Build Next.js (artefacto de `build` + servidor E2E)
+        env:
+          # ID sintético para e2e de consentimiento (no es producción).
+          NEXT_PUBLIC_GA_MEASUREMENT_ID: G-TEST000000
         run: pnpm build
 
       - name: Setup Playwright
         run: pnpm exec playwright install --with-deps chromium
 
       - name: E2E smoke (Playwright)
+        env:
+          NEXT_PUBLIC_GA_MEASUREMENT_ID: G-TEST000000
         run: pnpm test:e2e
 
       - name: Upload Playwright report
