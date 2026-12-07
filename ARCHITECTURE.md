@@ -24,8 +24,8 @@ incompatibles_. La arquitectura prioriza por tanto tres cualidades verificables:
 
 | Capa               | Tecnología                                     | Notas                                                              |
 | ------------------ | ---------------------------------------------- | ------------------------------------------------------------------ |
-| Framework          | **Next.js 16.2.7** (App Router, Turbopack)     | `next lint` eliminado; APIs de request async; `middleware`→`proxy` |
-| UI                 | React **19.2.4**, TypeScript 5 strict          | Sin `any`                                                          |
+| Framework          | **Next.js 16.4.6** (App Router, Turbopack)     | `next lint` eliminado; APIs de request async; `middleware`→`proxy` |
+| UI                 | React **19.2.7**, TypeScript 5 strict          | Sin `any`                                                          |
 | Estilos            | Tailwind CSS v4 (`@theme`)                     | Design System NASVE (negro/papel/oro/tinta)                        |
 | Datos + Auth       | Supabase (PostgreSQL, RLS)                     | `@supabase/ssr` (patrón cookies)                                   |
 | Almacenamiento     | Supabase Storage · bucket privado `arte-files` | Archivos de arte del cliente                                       |
@@ -34,7 +34,7 @@ incompatibles_. La arquitectura prioriza por tanto tres cualidades verificables:
 | Formularios        | react-hook-form + `@hookform/resolvers`        |                                                                    |
 | Hosting            | Vercel (región `cdg1`, París)                  | CI/CD + previews                                                   |
 | CDN/DNS            | Cloudflare                                     | Proxy + caché de assets                                            |
-| Gestor de paquetes | pnpm 11 (Node ≥ 20.9)                          | `pnpm-workspace.yaml`                                              |
+| Gestor de paquetes | pnpm 11 (Node 24)                              | `pnpm-workspace.yaml`                                              |
 | Tests              | Vitest + Testing Library · Playwright          | CI en GitHub Actions                                               |
 
 ## Diagrama de contexto

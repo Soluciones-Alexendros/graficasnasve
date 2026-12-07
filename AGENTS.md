@@ -60,7 +60,7 @@ Una sesión = una unidad cohesiva. PR pequeño. Mensajes al humano y commits en 
 
 ## Stack y comandos
 
-- Node 22 (`.nvmrc`), **pnpm 11.5.2**, Next.js 16 App Router, React 19, TypeScript strict, Tailwind v4, Vitest, Playwright
+- Node 24 (`.nvmrc`), **pnpm 11.5.2**, Next.js 16 App Router, React 19, TypeScript strict, Tailwind v4, Vitest, Playwright
 - Coverage documentado: mínimo de flota **≥ 70 %** (`docs/guides/calidad.md`)
 
 ```bash
@@ -71,7 +71,7 @@ pnpm build && make smoke
 make validate
 ```
 
-CI principal (`.github/workflows/ci.yml`, nombre **CI/CD**): jobs `quality`, `test`, `build`, `smoke`. El deploy a Vercel queda en `deploy.yml` (se dispara si CI/CD en `main` termina en éxito). No lo renombres.
+CI principal (`.github/workflows/ci.yml`, nombre **CI/CD**): jobs `quality`, `test`, `build`, `smoke`. Production la publica la integración Git de Vercel. `deploy.yml` no despliega: tras CI/CD en `main` comprueba el SHA promovido (`source=git`) y el HTTP 200 de esa revisión. Si faltan los secretos de lectura, el job falla. No renombres el workflow **CI/CD**.
 
 ## Convenciones
 
@@ -90,7 +90,7 @@ src/app/api/           presupuesto + webhook stripe (stub)
 src/lib/               catálogo, precio, supabase, validaciones Zod
 e2e/                   Playwright
 docs/                  architecture/, guides/, runbooks/
-.github/workflows/     ci.yml (quality/test/build/smoke) + deploy.yml
+.github/workflows/     ci.yml (quality/test/build/smoke) + deploy.yml (smoke-prod)
 ```
 
 ## Definition of Done
