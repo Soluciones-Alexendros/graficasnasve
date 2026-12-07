@@ -8,7 +8,7 @@
 
 ## Requisitos
 
-- Node 22 (`.nvmrc`) y pnpm 11.5.2 (`corepack enable`)
+- Node 24 (`.nvmrc`) y pnpm 11.5.2 (`corepack enable`)
 - Copia de `.env.example` → `.env.local` (Supabase/Resend solo si ejercitas presupuesto de verdad)
 
 ## Setup
