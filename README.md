@@ -61,8 +61,10 @@ GitHub Actions (workflow **CI/CD**) ejecuta en cada push/PR los jobs canónicos:
 2. **test** — Vitest
 3. **build** — `pnpm build` (artefacto `.next`)
 4. **smoke** — Playwright/Chromium
-5. **Production** — integración Git de Vercel al mergear en `main`
-6. **smoke-prod** — `deploy.yml` comprueba que el alias de Production es el SHA de Git (`source=git`) y que esa URL responde 200. No despliega.
+5. **secrets** — gitleaks (binario v8.30.1)
+6. **sca** — `pnpm audit --prod --audit-level=high` + OSV-Scanner (high)
+7. **Production** — integración Git de Vercel al mergear en `main` (ver `DEPLOYMENT.md`)
+8. **smoke-prod** — `deploy.yml` comprueba que el alias de Production es el SHA de Git (`source=git`) y que esa URL responde 200. No despliega.
 
 ## Contratos
 
