@@ -12,7 +12,7 @@ onlyBuiltDependencies:
 # vitest/config y @vitejs/plugin-react.
 # Overrides de seguridad: parches críticos/altos de Dependabot y pnpm audit.
 overrides:
-  vite: 8.1.6
+  vite: 8.1.7
   minimatch: 11.0.10
   glob: 14.0.6
   'brace-expansion@<1.1.21': 1.1.21
